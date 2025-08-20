@@ -1,0 +1,21 @@
+# Node modules
+node_modules/
+
+# Playwright test results
+playwright-report/
+test-results/
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# Build output
+dist/
+
+# Environment files
+.env
